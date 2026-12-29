@@ -205,14 +205,3 @@ Contributions are welcome! Please read our [Contributing Guide](CONTRIBUTING.md)
 ## 📄 License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## 🙏 Acknowledgments
-
-- Built with [ESPAsyncWebServer](https://github.com/mathieucarbou/ESPAsyncWebServer)
-- JSON handling by [ArduinoJson](https://arduinojson.org/)
-
-## 📞 Support
-
-- 📚 [Documentation](https://aaronbeckmann.github.io/ESP-DashboardPlus)
-- 🐛 [Issue Tracker](https://github.com/aaronbeckmann/ESP-DashboardPlus/issues)
-- 💬 [Discussions](https://github.com/aaronbeckmann/ESP-DashboardPlus/discussions)
